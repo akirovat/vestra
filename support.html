@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support — Vestra</title>
+  <meta name="description" content="Support for the Vestra mobile application: how to get help and answers to common questions.">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #ffffff;
+      --fg: #1a1d21;
+      --muted: #5b6470;
+      --rule: #e3e7ec;
+      --accent: #0b6b4f;
+      --card: #f6f8fa;
+      --measure: 68ch;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1216;
+        --fg: #e8eaed;
+        --muted: #a2abb6;
+        --rule: #262c33;
+        --accent: #57d3a7;
+        --card: #161b21;
+      }
+    }
+
+    *,
+    *::before,
+    *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--fg);
+      font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+        "Helvetica Neue", Arial, sans-serif;
+    }
+
+    .page {
+      max-width: var(--measure);
+      margin: 0 auto;
+      padding: 48px 24px 64px;
+    }
+
+    header {
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--rule);
+      margin-bottom: 32px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.75rem, 4vw, 2.25rem);
+      line-height: 1.2;
+      letter-spacing: -0.01em;
+    }
+
+    h2 {
+      margin: 2.25rem 0 0.75rem;
+      font-size: 1.2rem;
+      line-height: 1.3;
+    }
+
+    p,
+    ul,
+    ol {
+      margin: 0 0 1rem;
+    }
+
+    ul,
+    ol {
+      padding-left: 1.35rem;
+    }
+
+    li + li {
+      margin-top: 0.35rem;
+    }
+
+    a {
+      color: var(--accent);
+      text-underline-offset: 2px;
+    }
+
+    a:focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 3px;
+      border-radius: 2px;
+    }
+
+    .dates {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.925rem;
+    }
+
+    .summary {
+      margin: 0 0 2rem;
+      padding: 18px 20px;
+      background: var(--card);
+      border: 1px solid var(--rule);
+      border-radius: 12px;
+    }
+
+    .summary p:last-child {
+      margin-bottom: 0;
+    }
+
+    nav.toc {
+      margin: 0 0 2rem;
+      font-size: 0.95rem;
+    }
+
+    nav.toc ol {
+      columns: 2;
+      column-gap: 2rem;
+    }
+
+    nav.toc li {
+      break-inside: avoid;
+    }
+
+    footer {
+      margin-top: 3rem;
+      padding-top: 20px;
+      border-top: 1px solid var(--rule);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    .steps {
+      margin: 0 0 1rem;
+    }
+
+    @media (max-width: 520px) {
+      nav.toc ol {
+        columns: 1;
+      }
+    }
+
+    @media print {
+      :root {
+        color-scheme: light;
+        --bg: #ffffff;
+        --fg: #000000;
+        --muted: #333333;
+        --rule: #cccccc;
+        --accent: #000000;
+        --card: #ffffff;
+      }
+
+      nav.toc {
+        display: none;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <h1>Support</h1>
+      <p class="dates">Help with the Vestra app and this website</p>
+    </header>
+
+    <main id="main">
+      <div class="summary">
+        <p>
+          <strong>Vestra</strong> is a personal investment log for iPhone and
+          iPad. Your portfolio stays on your device, so most things can be fixed
+          right in the app. If you need help, start below or contact us.
+        </p>
+      </div>
+
+      <nav class="toc" aria-label="Contents">
+        <ol>
+          <li><a href="#contact">Contact us</a></li>
+          <li><a href="#data">Where is my data</a></li>
+          <li><a href="#add">Adding a holding</a></li>
+          <li><a href="#value">Updating the value</a></li>
+          <li><a href="#export">Exporting to CSV</a></li>
+          <li><a href="#delete">Deleting data</a></li>
+          <li><a href="#articles">Articles don’t load</a></li>
+          <li><a href="#lock">Face ID lock</a></li>
+          <li><a href="#sync">Several devices</a></li>
+          <li><a href="#advice">Is this advice</a></li>
+          <li><a href="#language">Languages and iOS</a></li>
+          <li><a href="#privacy">Privacy</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="contact">Contact us</h2>
+      <p>
+        The fastest way to report a problem or ask a question is our public issue
+        tracker:
+      </p>
+      <p>
+        <a href="https://github.com/akirovat/vestra/issues">github.com/akirovat/vestra/issues</a>
+      </p>
+      <p>
+        Please include your iOS version, the app version (Settings → About), and
+        what you did just before the problem. Screenshots of an error message
+        help too.
+      </p>
+      <p>
+        Vestra has no account, so we cannot look up your portfolio. Never post
+        personal financial information in a public issue.
+      </p>
+
+      <h2 id="data">Where is my data stored?</h2>
+      <p>
+        Everything you enter — holdings, operations and settings — is stored only
+        on this device. There is no account, no sign-in and no cloud sync. If you
+        delete the app or delete your holdings, the data is removed from the
+        device; copies can remain in device backups that you control.
+      </p>
+
+      <h2 id="add">How do I add a holding?</h2>
+      <p>
+        Open the <strong>Portfolio</strong> tab and tap <strong>+</strong>. Give
+        the holding a name, choose a type (stocks, bonds, funds, deposit, crypto
+        or other) and save it. Then open the holding and use
+        <strong>I put money in</strong> or <strong>I took money out</strong> to
+        record the dates and amounts.
+      </p>
+
+      <h2 id="value">How do I update the current value?</h2>
+      <p>
+        Open the holding and tap the <strong>Current value</strong> tile. Enter
+        what the holding is worth today, or leave it empty if you have taken
+        everything out. Vestra uses this value to calculate the result and the
+        return.
+      </p>
+
+      <h2 id="export">How do I export my data?</h2>
+      <p>
+        Go to <strong>Settings → Export to CSV</strong>. Vestra creates a
+        spreadsheet with every operation and opens the system share sheet, so you
+        can save it to Files, send it by email, or open it in another app.
+      </p>
+
+      <h2 id="delete">How do I delete a holding or all data?</h2>
+      <ul>
+        <li>
+          To remove one holding, open it and tap
+          <strong>Delete holding</strong>.
+        </li>
+        <li>
+          To remove everything, go to <strong>Settings → Delete all holdings</strong>.
+        </li>
+      </ul>
+      <p>Both actions cannot be undone, so export a CSV first if you may need the data.</p>
+
+      <h2 id="articles">The Articles tab says it couldn’t load articles</h2>
+      <p>
+        Articles are the only content Vestra loads from the internet. Check your
+        connection, then tap <strong>Try again</strong> or pull the list down to
+        refresh. Everything else in the app works without a connection.
+      </p>
+
+      <h2 id="lock">I turned on Face ID and can’t unlock</h2>
+      <p>
+        The lock in <strong>Settings → Lock with Face ID</strong> asks for Face ID
+        or your device passcode every time you open Vestra. If Face ID is not
+        available, use the passcode option on the system prompt. Keep a device
+        passcode set before you enable the lock.
+      </p>
+
+      <h2 id="sync">Does Vestra sync between devices?</h2>
+      <p>
+        No. Each device keeps its own portfolio. To move data to another device,
+        export a CSV and keep it in your own storage.
+      </p>
+
+      <h2 id="advice">Does Vestra give investment advice?</h2>
+      <p>
+        No. Vestra is a personal record of what you put in and what you took out.
+        The Simulations tab contains simplified educational models shown for
+        illustration only; they are not valuations, forecasts or recommendations.
+        Investing involves risk, including the possible loss of money.
+      </p>
+
+      <h2 id="language">Languages and system requirements</h2>
+      <p>
+        Vestra is available in English and Estonian and follows your device
+        language. It runs on iPhone and iPad with iOS 15 or later.
+      </p>
+
+      <h2 id="privacy">Privacy</h2>
+      <p>
+        Read the <a href="index.html">Privacy Policy</a> for details on what the
+        app stores and which network requests it makes.
+      </p>
+    </main>
+
+    <footer>
+      <p>
+        © 2026 Vestra. All rights reserved. ·
+        <a href="index.html">Privacy Policy</a>
+      </p>
+    </footer>
+  </div>
+</body>
+</html>
